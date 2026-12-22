@@ -1,3 +1,3 @@
-// OpenNext Cloudflare adapter configuration.
-// Default settings are sufficient for this starter; configure remote cache later.
-export default {};
+import { defineCloudflareConfig } from "@opennextjs/cloudflare";
+
+export default defineCloudflareConfig();
